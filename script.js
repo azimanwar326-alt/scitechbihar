@@ -36,14 +36,23 @@ const jsonFiles = {
     cbse: {
         class6cbse: "sc6cbse-bilingual.json",
         class7cbse: "sc7cbse-bilingual.json",
+        class8cbse: "sc8cbse-bilingual.json",
+    
+        class6cbse: "eng6cbse-bilingual.json",
+        class7cbse: "sc7cbse-bilingual.json",
         class8cbse: "sc8cbse-bilingual.json"
     },
 
     biharboard: {
         class6biharboard: "sc6biharboard-bilingual.json",
         class7biharboard: "sc7biharboard-bilingual.json",
-        class8biharboard: "sc8biharboard-bilingual.json"
-    }
+        class8biharboard: "sc8biharboard-bilingual.json",
+    
+
+        class6biharboard: "eng6biharboard-bilingual.json",
+        class7biharboard: "eng7biharboard-bilingual.json",
+        class8biharboard: "eng8biharboard-bilingual.json"
+    },
 };
 
 // Select JSON file automatically
