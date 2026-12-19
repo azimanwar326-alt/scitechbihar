@@ -38,7 +38,7 @@ const jsonFiles = {
         class7cbse: "sc7cbse-bilingual.json",
         class8cbse: "sc8cbse-bilingual.json",
     
-        class6cbse: "eng6cbse-bilingual.json",
+        class6cbse: "sc6cbse-bilingual.json",
         class7cbse: "sc7cbse-bilingual.json",
         class8cbse: "sc8cbse-bilingual.json"
     },
