@@ -14,7 +14,7 @@ let timeLeft = 30;
 
 // URL पैरामीटर हटा दिए गए हैं। अब डेटा सीधे HTML के body attributes से लिया जाएगा।
 const classNum = document.body.getAttribute('data-class') || '6' || '6cbse'; 
-const subject = document.body.getAttribute('data-sub') || 'sci'; 
+const subject = document.body.getAttribute('data-sub') || 'sc'; 
 
 // डायनामिक फाइल का नाम और डेटा की 'Key' तय करना
 // अगर class 6 है तो 'mcq-bilingual.json' अन्यथा 'sci7-bilingual.json' आदि
