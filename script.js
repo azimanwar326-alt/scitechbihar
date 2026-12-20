@@ -31,38 +31,48 @@ const board = document.body.dataset.board;
 const classKey = document.body.dataset.class;
 const chapterKey = document.body.dataset.page;
 
-// JSON file configuration
+
+
+
+// JSON File Configuration
 const jsonFiles = {
     cbse: {
-        class6cbse: "sc6cbse-bilingual.json",
-        class7cbse: "sc7cbse-bilingual.json",
-        class8cbse: "sc8cbse-bilingual.json",
-    
-        class6cbse: "sc6cbse-bilingual.json",
-        class7cbse: "sc7cbse-bilingual.json",
-        class8cbse: "sc8cbse-bilingual.json"
+        sci: {
+            class6cbse: "sc6cbse-bilingual.json",
+            class7cbse: "sc7cbse-bilingual.json",
+            class8cbse: "sc8cbse-bilingual.json"
+        },
+
+        eng: {
+            class6cbse: "eng6cbse-bilingual.json",
+            class7cbse: "eng7cbse-bilingual.json",
+            class8cbse: "eng8cbse-bilingual.json"
+        }
     },
 
     biharboard: {
-        class6biharboard: "sc6biharboard-bilingual.json",
-        class7biharboard: "sc7biharboard-bilingual.json",
-        class8biharboard: "sc8biharboard-bilingual.json",
-    
+        sci: {
+            class6biharboard: "sc6biharboard-bilingual.json",
+            class7biharboard: "sc7biharboard-bilingual.json",
+            class8biharboard: "sc8biharboard-bilingual.json"
+        },
 
-        class6biharboard: "eng6biharboard-bilingual.json",
-        class7biharboard: "eng7biharboard-bilingual.json",
-        class8biharboard: "eng8biharboard-bilingual.json"
-    },
+        eng: {
+            class6biharboard: "eng6biharboard-bilingual.json",
+            class7biharboard: "eng7biharboard-bilingual.json",
+            class8biharboard: "eng8biharboard-bilingual.json"
+        }
+    }
 };
 
 // Select JSON file automatically
-const fileName = jsonFiles[board]?.[classKey];
+const fileName = jsonFiles[board]?.[subject]?.[classKey];
 
-// Check JSON file
 if (!fileName) {
-    console.error("JSON FILE NOT FOUND:", board, classKey);
+    console.error("JSON FILE NOT FOUND:", board, subject, classKey);
 } else {
     console.log("BOARD:", board);
+    console.log("SUBJECT:", subject);
     console.log("CLASS KEY:", classKey);
     console.log("CHAPTER KEY:", chapterKey);
     console.log("JSON FILE:", fileName);
