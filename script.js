@@ -37,7 +37,7 @@ const chapterKey = document.body.dataset.page;
 // JSON File Configuration
 const jsonFiles = {
     cbse: {
-        sci: {
+        sc: {
             class6cbse: "sc6cbse-bilingual.json",
             class7cbse: "sc7cbse-bilingual.json",
             class8cbse: "sc8cbse-bilingual.json"
@@ -51,7 +51,7 @@ const jsonFiles = {
     },
 
     biharboard: {
-        sci: {
+        sc: {
             class6biharboard: "sc6biharboard-bilingual.json",
             class7biharboard: "sc7biharboard-bilingual.json",
             class8biharboard: "sc8biharboard-bilingual.json"
